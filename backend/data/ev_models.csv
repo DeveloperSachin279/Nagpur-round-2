@@ -1,0 +1,15 @@
+model_name,battery_capacity_kwh,range_km,efficiency_kwh_per_km
+Tata Nexon EV,40.5,312,0.130
+Tata Nexon EV Max,40.5,437,0.093
+Tata Tiago EV,26.0,315,0.083
+MG ZS EV,50.3,461,0.109
+MG Comet,17.3,230,0.075
+Mahindra XUV400,39.4,456,0.086
+Hyundai Kona,39.2,452,0.087
+Hyundai Ioniq 5,72.6,631,0.115
+BYD Atto 3,60.5,521,0.116
+BYD Seal,82.5,650,0.127
+Citroen eC3,29.2,320,0.091
+Kia EV6,77.4,708,0.109
+BMW iX1,66.5,440,0.151
+Tata Punch EV,35.0,421,0.083
